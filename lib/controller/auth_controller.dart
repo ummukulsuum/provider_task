@@ -3,6 +3,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 class AuthProvider extends ChangeNotifier {
   bool isLoggedIn = false;
+   bool isChecking = true;
 
   AuthProvider() {
     checkLoginStatus();
